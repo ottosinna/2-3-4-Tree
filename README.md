@@ -1,1 +1,4 @@
 # 2-3-4-Tree
+
+
+A 2-3-4 tree is a self-balancing multiway search tree where each node can have 2, 3, or 4 children and 1, 2, or 3 data items respectively, maintaining perfect balance by ensuring all leaf nodes are at the same level through node splitting during insertion. This Java implementation consists of three main classes: Tree234 manages the overall tree structure with methods for finding and inserting values while handling node splitting when nodes become full; Node represents tree nodes containing data items and child references, with methods for managing connections and maintaining sorted order; and DataItem simply wraps the stored long values. The insertion process involves traversing down to the appropriate leaf node, splitting any full nodes encountered along the way to prevent overflow, then inserting the new value while maintaining the tree's balanced properties through careful redistribution of items and children during splits.
